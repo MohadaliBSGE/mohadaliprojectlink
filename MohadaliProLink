@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate Change and Geodetic Engineering</title>
+<style>
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #222; background: #f4f6f4; line-height: 1.6; }
+  header { background: #1f5c3a; color: #fff; padding: 40px 20px; text-align: center; }
+  header h1 { margin: 0 0 8px; font-size: 2rem; }
+  header p { margin: 4px 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; }
+  .intro { background: #fff; border: 1px solid #d5ddd7; border-radius: 8px; padding: 18px; margin-bottom: 20px; }
+  .buttons { display: grid; gap: 12px; }
+  a.topic { display: block; text-decoration: none; font-size: 1.05rem; padding: 16px; border: 2px solid #1f5c3a; background: #fff; color: #1f5c3a; border-radius: 8px; cursor: pointer; text-align: left; }
+  a.topic:hover { background: #1f5c3a; color: #fff; }
+  .popup { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,.6); z-index: 10; overflow: auto; padding: 20px; box-sizing: border-box; }
+  .popup:target { display: block; }
+  .box { max-width: 560px; margin: 30px auto; background: #fff; border-radius: 10px; padding: 24px; }
+  .box h2 { margin-top: 0; color: #1f5c3a; }
+  .box ul { padding-left: 20px; }
+  .box li { margin-bottom: 8px; }
+  .close { display: inline-block; text-decoration: none; margin-top: 10px; padding: 10px 20px; border: 0; background: #1f5c3a; color: #fff; border-radius: 6px; cursor: pointer; font-size: 1rem; }
+  footer { text-align: center; font-size: .9rem; color: #555; padding: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Climate Change and Geodetic Engineering</h1>
+  <p>How geodetic engineers help measure and respond to a changing planet</p>
+  <p><b>Yusuf Erkhan D. Mohadali</b> | BSGE 3</p>
+</header>
+
+<main>
+  <div class="intro">
+    <p>Climate change affects our coasts, our land, and our safety. Geodetic engineers measure the Earth very precisely, so we can see exactly how it is changing and help communities prepare. Click a topic below to learn more.</p>
+  </div>
+
+  <div class="buttons">
+    <a class="topic" href="#d1">1. What is climate change?</a>
+    <a class="topic" href="#d2">2. What are its effects?</a>
+    <a class="topic" href="#d3">3. What can we do about it?</a>
+  </div>
+</main>
+
+<div class="popup" id="d1"><div class="box">
+  <h2>What is climate change?</h2>
+  <p>Climate change is a long-term change in the Earth's temperature and weather patterns. Today, most of it is caused by human activities such as burning coal, oil, and gas, and cutting down forests.</p>
+  <p>These activities release greenhouse gases like carbon dioxide. The gases trap heat in the atmosphere, so the planet slowly gets warmer.</p>
+  <p><b>Role of geodetic engineering:</b> Geodesy is the science of measuring the Earth's shape, size, and movement. With GPS/GNSS, satellites, and LiDAR, we can detect changes in sea level and land height in millimeters.</p>
+  <a class="close" href="#">Close</a>
+</div></div>
+
+<div class="popup" id="d2"><div class="box">
+  <h2>What are its effects?</h2>
+  <ul>
+    <li><b>Rising sea levels:</b> Melting ice and warmer water make seas rise. This is tracked with tide gauges and satellites.</li>
+    <li><b>Sinking land:</b> Some areas are sinking, which makes floods worse. GNSS stations can detect this.</li>
+    <li><b>Coastal erosion:</b> Shorelines are shrinking. Repeated surveys and drone mapping show how much land is lost.</li>
+    <li><b>Floods and landslides:</b> Heavier rain increases the risk. Elevation maps show which areas are most in danger.</li>
+    <li><b>Stronger typhoons:</b> Warmer oceans can make storms more intense, which affects communities in the Philippines.</li>
+  </ul>
+  <a class="close" href="#">Close</a>
+</div></div>
+
+<div class="popup" id="d3"><div class="box">
+  <h2>What can we do about it?</h2>
+  <p><b>As geodetic engineers:</b></p>
+  <ul>
+    <li>Make accurate hazard maps for floods, landslides, and coastlines.</li>
+    <li>Keep monitoring land and sea changes over time.</li>
+    <li>Share map data so local governments and communities can plan ahead.</li>
+  </ul>
+  <p><b>As everyday people:</b></p>
+  <ul>
+    <li>Save electricity and use public transport, walking, or biking.</li>
+    <li>Plant trees and protect mangroves and forests.</li>
+    <li>Reduce waste and spread awareness to family and friends.</li>
+  </ul>
+  <a class="close" href="#">Close</a>
+</div></div>
+
+<footer>
+  Made by Yusuf Erkhan D. Mohadali, BSGE 3 | Information based on general climate science from NASA and the IPCC.
+</footer>
+
+</body>
+</html>
